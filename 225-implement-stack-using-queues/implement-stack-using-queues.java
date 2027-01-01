@@ -1,5 +1,5 @@
 class MyStack {
-    private Queue<Integer>q;
+    public Queue<Integer>q;
     public MyStack() {
         q=new LinkedList<>();
     }
