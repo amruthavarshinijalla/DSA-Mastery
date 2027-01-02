@@ -6,7 +6,7 @@ class Solution {
             char c=s.charAt(i);
             if (Character.isDigit(c)){
                 int n=c-'0';
-                if (n>a) {
+                if (n>a){
                     b=a;
                     a=n;
                 } else if (n>b&&n<a){
